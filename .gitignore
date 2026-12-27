@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.DS_Store
+
+# Personal: webcam recordings and saved calibration
+*.mp4
+!input.mp4
+calibration.json
